@@ -4,42 +4,45 @@ in Spanish if you prefer
 including questions about translation
 ## who am I
 Jeff Brown
+
 Chief Technology Officer
+
 Observatorio Fiscal
+
 # what we do
 ## research
 ofiscal.org
 ### what does the government do?
 This question is too complex!
+
 How can we make it simpler?
 ### simpler question: How big is government?
 Colombian GDP is about 1e15 pesos ("1 mil billones").
+
 The government uses about 1/5 of that (2e14 = "200 billones")
 #### How does that compare to the the world?
 The world has 7.5 * 10^9 people (Colombia has about 49 million),
 and GDP for the world is about 2.5 * 10^17 pesos
 ("250 mil billones").
 
-2.5e17 / 1e15 = 250
-Colombia controls about 1/250 of all the money in the world,
+2.5e17 / 1e15 = 250. So Colombia controls about 1/250 of all the money in the world,
 
-2.5e17 / 2e14 = 1250
-and the Colombian government controls about 1/1250.
+2.5e17 / 2e14 = 1250. So the Colombian government controls about 1/1250.
 ### what does govt spend on?
-health care
-education
-pensions
-prisons
-infrastructure (roads, bridges, airports, etc.)
-public transport (esp. buses)
-public safety -- police, fire departments
-military
-parks
-the courts system 
-  (e.g. the buildings, the staff)
-salaries for government workers
-running elections
-many more!
+* health care
+* education
+* pensions
+* prisons
+* infrastructure (roads, bridges, airports, etc.)
+* public transport (esp. buses)
+* public safety -- police, fire departments
+* military
+* parks
+* the courts system 
+   (e.g. the buildings, the staff)
+* salaries for government workers
+* running elections
+* many more!
 ### where does govt get its money? g
 taxes
   IVA + income tax = 2/3 of tax revenue
@@ -168,4 +171,3 @@ That is, explain how a law can hurt people when
 it was supposed to help them.
 ## Give an example of a government program that affects different people in different ways
 It can be ea tax, an expenditure, or any other law.
-
