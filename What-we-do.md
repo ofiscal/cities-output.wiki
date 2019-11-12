@@ -73,74 +73,11 @@ https://github.com/ofiscal/cities-output
 * race -- in Colombia, not really
 ## sharing the research
 If I have time I'll talk about that at the end.
+
 # why we do it
-## most countries don't have someone doing this
-Independent analysis of government policy.
 
-(We were the first in Colombia.)
+(See "Why we do it", in sidebar at right.)
 
-independent funding: from economics @ Javeriana
-## anti-goals
-### corruption
-#### conscious and unconscious
-#### less common than you might think
-Corruption draws more attention than other government actions.
-
-Honest, well-intentioned people are rife in government.
-
-Problems due to ignorance can look like corruption.
-### waste
-* bridges to nowhere
-* duplicate infrastructure
-* unfinished projects
-## goal: better policy
-### what's a good policy?
-(why I studied economics!)
-#### everyone believes in
-Pareto improvements
-#### the vast majority believe in
-progressive taxes (it's in the constitution)
-free markets
-competition
-#### oligopoly? unions?
-patents
-
-safety and|versus freedom
-#### unintended consequences
-##### (taxi) licenses
-high prices
-
-lousy service
-##### freedom of (mortgage) contract
-##### price controls
-###### minimum wage
-equal across the country
-
-50% of Colombia must work informally
-###### maximum rent
-lousy service
-
-queueing
-
-housing shortages
-###### forced (retirement) savings
-are people irrational?
-### sub-goals
-#### transparency
-##### for the people
-##### for the government itself
-details matter
-
-scanned PDFs : hard to use, even if technically availablex
-
-is it corruption?
-#### civic involvement
-vote!
-
-tell your legislators how you feel!
-
-talk to people about politics!
-##### example: Evo Morales
 # probably no time
 ## sharing the research
 ### to who
@@ -182,16 +119,3 @@ graphic designer
 Youtuber (former)
 chief technology officer (me)
 # we have volunteer opportunities!
-# quiz
-For each of these questions,
-
-you can use examples I talked about,
-
-or you can talk about something else.
-## Name 7 things government spends money on
-## Give an example of unintended consequences of a law
-That is, explain how a law can hurt people when
-
-it was supposed to help them.
-## Give an example of a government program that affects different people in different ways
-It can be ea tax, an expenditure, or any other law.
