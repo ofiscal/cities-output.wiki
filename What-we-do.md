@@ -1,7 +1,8 @@
 # intro
 ## ask me questions
-in Spanish if you prefer
-including questions about translation
+* in Spanish if you prefer
+* including questions about translation
+
 ## who am I
 Jeff Brown
 
@@ -9,17 +10,18 @@ Chief Technology Officer
 
 Observatorio Fiscal
 
-# what we do
-## research
+# what we (Observatorio Fiscal) do
+## research the government
 ofiscal.org
-### what does the government do?
-This question is too complex!
 
-How can we make it simpler?
+### what does the government do?
+It's complicated!
+
 ### simpler question: How big is government?
 Colombian GDP is about 1e15 pesos ("1 mil billones").
 
 The government uses about 1/5 of that (2e14 = "200 billones")
+
 #### How does that compare to the the world?
 The world has 7.5 * 10^9 people (Colombia has about 49 million),
 and GDP for the world is about 2.5 * 10^17 pesos
@@ -28,6 +30,7 @@ and GDP for the world is about 2.5 * 10^17 pesos
 2.5e17 / 1e15 = 250. So Colombia controls about 1/250 of all the money in the world,
 
 2.5e17 / 2e14 = 1250. So the Colombian government controls about 1/1250.
+
 ### what does govt spend on?
 * health care
 * education
@@ -43,23 +46,32 @@ and GDP for the world is about 2.5 * 10^17 pesos
 * salaries for government workers
 * running elections
 * many more!
+
 ### where does govt get its money?
+
 #### taxes
 IVA + income tax = 2/3 of tax revenue.
 
 There are many other kinds.
 
 #### regalias
+
 ### effects, historical and projected
+
 ### example: municipal finance reports
 https://github.com/ofiscal/cities-output
+
 ## our research process
+
 ### we read the laws
+
 ### we use public data
 * Encuesta Nacional de Presupuestos de Hogares
 * DIAN
 * anonymized tax data: maybe soon
+
 ### we draw pictures
+
 #### demographics
 * age
 * income
@@ -71,6 +83,7 @@ https://github.com/ofiscal/cities-output
 * pensioned
 * literate
 * race -- in Colombia, not really
+
 ## sharing the research
 If I have time I'll talk about that at the end.
 
@@ -78,44 +91,56 @@ If I have time I'll talk about that at the end.
 
 (See "Why we do it", in sidebar at right.)
 
+# we have volunteer opportunities!
+
 # probably no time
+
 ## sharing the research
+
 ### to who
+
 #### everyone
+
 ##### with internet connection
+
 ##### with 8th grade reading level
+
 #### academics
+
 #### Congress
 sometimes they ask us
 
 sometimes we reach out to them
+
 ### through what media
+
 #### we talk to reporters
 tv, radio
 
 periodicals
+
 #### we appear in person in the media
 interviews
 
 Zona Franca-style debates
+
 #### we set up public events
 e.g. a discussion of the minimum income
+
 #### we publish online, and blog
+
 ## who we are
 ofiscal.org
 
 I am the only non-Colombian
+
 ### positions, current and former
-director
-
-analysts
-*  a tax analyst
-*  a spending analyst
-*  a gender studies analyst (former)
-*  a pensions analyst (former)
-
-communications director
-graphic designer
-Youtuber (former)
-chief technology officer (me)
-# we have volunteer opportunities!
+* director
+* a tax analyst
+* a spending analyst
+* a gender studies analyst (former)
+* a pensions analyst (former)
+* communications director
+* graphic designer
+* Youtuber (former)
+* chief technology officer (me)
